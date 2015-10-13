@@ -129,6 +129,25 @@ HIPAA, SOC1/SSAE 16/ISAE 3402, SOC 2, SOC 3, PCI DSS Level 1, ISO 27001, FedRAMP
 * Users and service management
 * Controls access to AWS resources
 * Multi-factor authentication
+* API access
+
+
+###The AWS Free Tier
+
+* Easy and Fast sign up to get an account on AWS
+* Excellent for training and concepts
+* Allows limited workloads and resources
+* Offers basic support and access to resources
+* Only credit card and phone number is needed
+* Monthly recurring program
+* Some services are only allowed for 12 months(EC2, ELB, EBS, S3)
+* Will be discounted from the bill continuously
+* Charges over free tier will be charged to credit card
+
+
+
+
+
 
 
 
