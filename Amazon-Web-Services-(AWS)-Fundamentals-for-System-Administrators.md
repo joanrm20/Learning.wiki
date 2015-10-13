@@ -132,7 +132,7 @@ HIPAA, SOC1/SSAE 16/ISAE 3402, SOC 2, SOC 3, PCI DSS Level 1, ISO 27001, FedRAMP
 * API access
 
 
-###The AWS Free Tier
+##The AWS Free Tier
 
 * Easy and Fast sign up to get an account on AWS
 * Excellent for training and concepts
@@ -143,6 +143,48 @@ HIPAA, SOC1/SSAE 16/ISAE 3402, SOC 2, SOC 3, PCI DSS Level 1, ISO 27001, FedRAMP
 * Some services are only allowed for 12 months(EC2, ELB, EBS, S3)
 * Will be discounted from the bill continuously
 * Charges over free tier will be charged to credit card
+
+
+##Working with AWS Storage: Ephemeral and S3
+
+###Understanding Ephemeral Storage
+* Instance store
+* Temporary block-level storage
+* Free storage with and EC2 instance
+* Data is lost when instance is terminated or stopped
+* There is no SLA, access speed is not guaranteed
+* Buffers, caches, scratch data, etc...
+* Replicated data for load-balanced web servers
+
+###Amazon Simple Storage Service(S3)
+
+* First AWS service introduced in 2006
+* Internet accessible storage via HTTP / HTTPS
+* Audio, video, images backup,etc..
+* Unlimited bucket size
+* Up to 5TB object size
+* Priced on storage used and transfer out
+* It's not a file system
+* 99.99% SLA
+
+
+###Two Types of S3 Storage
+
+* Standard storage
+  * 99.999999999% durability
+  * First 1TB $0.300 / GB
+
+* Reduced Redundancy Storage (RRS)
+  * First 1TB $0.0240 / GB
+  * Reduced durability - 99.99%
+
+* Granular storage type selection
+
+
+
+
+
+
 
 
 
