@@ -10,7 +10,7 @@
  * AWS Certified Solutions Architect - Profesional/Associate, AWS Certified DevOps Engineer - Profesional,
    AWS Certified Developer Associate, AWS Certified SysOps Administrator - Associate.
 
-##What's is Cloud Computing?
+##What is Cloud Computing?
  * **A model for enabling ubiquitous, convenient, on-demand network access to a shared pool of configurable computing resources** (e.g networks, servers, storage, applications, and services) that can be rapidly provisioned and released with minimal management effort or service provider interaction.
 
 
