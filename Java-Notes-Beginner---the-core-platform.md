@@ -9,9 +9,12 @@ Streams is an ordered sequence of data.
 * Abstracts details of underlying source destination
 * Streams types are unidirectional
 
-### Streams are broken in two categories
+### Streams Overview - Streams are broken in two categories
 * Byte streams
     * Interact as bynary data
+* Text Streams
+    * Interact as Unicode characters
+
 
 
 
