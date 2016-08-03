@@ -4,6 +4,15 @@
 
 ## Input and OutPut with Streams and Files
 
+Streams is an ordered sequence of data.
+* They provide a common I/O model
+* Abstracts details of underlying source destination
+* Streams types are unidirectional
+
+### Streams are broken in two categories
+* Byte streams
+    * Interact as bynary data
+
 
 
 
