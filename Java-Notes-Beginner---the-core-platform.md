@@ -11,10 +11,13 @@ Streams is an ordered sequence of data.
 
 ### Streams Overview - Streams are broken in two categories
 * Byte streams
-    * Interact as bynary data
+    * Interact as binary data
 * Text Streams
     * Interact as Unicode characters
 
+### Reading from Stream
+* Reading from InputStream class
+* REading from Reader class
 
 
 
