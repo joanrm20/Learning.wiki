@@ -1,4 +1,12 @@
 ## The Single Immutable State Tree
+***
+Represent whole seed as a single JavaScript Object
+All mutations 
+
+### First principle of redux:
+Everything that changes in your application including the data and ui state is contain in a single object called
+state or state tree. 
+
 ## Describing State Changes with Actions
 ## Pure and Impure Functions
 ## The Reducer Function
@@ -21,4 +29,3 @@
 ## Extracting Container Components (VisibleTodoList)
 ## Passing the Store Down Explicitly via Context
 ## Passing the Sore Down with <Provider> from React Redux
-## 
