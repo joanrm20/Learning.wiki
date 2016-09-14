@@ -4,7 +4,7 @@ Represent whole seed as a single JavaScript Object
 All mutations 
 
 * First principle of redux:
-**  Everything that changes in your application including the data and ui state is contain in a single object called
+    + Everything that changes in your application including the data and ui state is contain in a single object called
 state or state tree. 
 
 ## Describing State Changes with Actions
