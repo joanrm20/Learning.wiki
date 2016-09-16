@@ -14,8 +14,22 @@ state or state tree.
 
  
 ## Pure and Impure Functions
+* Pure: Depends only in the values of their arguments; Do not have any observables side effects side effects like network or DB call, it calculates the new value. Do not modify the values passed to them. 
+
+* Impure : They may have side effects, they may override the values it's passed to them. Some functions on Redux have to be pure.
+
 ## The Reducer Function
+
+* Third principle of Redux:
+    + To describe state mutations you have to write a function that takes the pr of the app the action being dispatch and returns next state and have to be a pure function. This function it's called a reducer.
+
+* The states mutations in the app need to be describe as a pure function that takes the previous state and the action being dispatch and returns the next state of the app. 
+
 ## Writing a Counter Reducer with Tests
+
+*  A Reducer takes the state and action as an arguments and returns next state.
+
+
 ## Store Methods: getState(), dispatch() and subscribe()
 ## Implementing Store from Scratch
 ## React Counter Example
