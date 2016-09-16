@@ -8,6 +8,11 @@ All mutations
 state or state tree. 
 
 ## Describing State Changes with Actions
+
+* Second principle of redux:
+    + The state is read only, the only way to change the state tree is by dispatching an action. An action is a plain js object describing in the minimum way what change in the app, wether it is initiate by a network request or by an user interaction. 
+
+ 
 ## Pure and Impure Functions
 ## The Reducer Function
 ## Writing a Counter Reducer with Tests
