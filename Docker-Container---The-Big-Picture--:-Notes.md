@@ -1,5 +1,7 @@
 ## What are Containers
 
+Package your application into a standardized unit for software development. Docker containers wrap a piece of software in a complete filesystem that contains everything needed to run: code, runtime, system tools, system libraries – anything that can be installed on a server.
+
 * More efficient than hypervisor virtualization
 * Less mature than hypervisor virtualization
 * Less mature than hypervisor ecosystem
@@ -28,7 +30,36 @@
     + Operates under Linux Foundation
 
 ## Preparing to Thrive in a Container World
+
+* Personal Preparedness
+    + Docker Deep Dive (Pluralsight)
+    + Integrating Docker with Devops Automated WorkFlows
+    + ....
+
+*Organizational and Team Preparedness
+    + Accept that Containers are coming
+    + Determine wether you already have containers hiding in your estate
+    + Start making it official
+    + Don't ignore Operations
+    + Orchestration, clustering, management tools..
+    + Get devs and ops talking to each other
+
+* Why being prepared is so important
+
+   + Docker adoption up to 500%
+   + 2/3rds of those who try Docker end up using Docker
+   + 6% of hosts run Docker
+   + Companies triple the number of containers in their fist 6 months
+
 ## What Kind of Work will containers Do
+* Stateful vs Stateless
+    + Stateless:
+        + Does not keep any changes or data
+        + 
+    + Keep changes and data
+        + 
+* Docker and containers can handle stateful and stateless workloads 
+
 ## Docker Hub and Other Container Registries
 ## Are Docker Containers Ready for Production and the Enterprise
 ## What is Container orchestration all about
