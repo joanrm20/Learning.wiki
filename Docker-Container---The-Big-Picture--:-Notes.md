@@ -36,7 +36,7 @@ Package your application into a standardized unit for software development. Dock
     + Integrating Docker with Devops Automated WorkFlows
     + ....
 
-*Organizational and Team Preparedness
+* Organizational and Team Preparedness
     + Accept that Containers are coming
     + Determine wether you already have containers hiding in your estate
     + Start making it official
@@ -55,11 +55,12 @@ Package your application into a standardized unit for software development. Dock
 * Stateful vs Stateless
     + Stateless:
         + Does not keep any changes or data
-        + 
-    + Keep changes and data
-        + 
+    + StateFul
+        + Keep changes and data
 * Docker and containers can handle stateful and stateless workloads 
 
+* StateLess
+  
 ## Docker Hub and Other Container Registries
 ## Are Docker Containers Ready for Production and the Enterprise
 ## What is Container orchestration all about
