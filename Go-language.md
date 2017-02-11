@@ -21,8 +21,30 @@ Allow to handle concurrency by communicating through message and passing data in
 * FAST compile times
 * No inheritance (inheritance typically bad, better to use composition)
 
+## Basic Types
+* bool
+* string
+* int, int8, int16, int64
+* uint, uint8, uint16, uint32, uint64, uintptr
+* byte(uint8)
+* rune (int32), like a char
+* float32, float64
+* complex64, complex128
 
+## Other Types
 
+* Array
+* Slice (vector or list, easy to use)
+* Struct
+* Pointer
+* Function
+* Interface
+* Map
+* Channel
+
+## Pointer Basics
+
+Simplified version on pointers, pointer is just a type of variable that is going to contain a memory address of another variable. 
 
 
 
