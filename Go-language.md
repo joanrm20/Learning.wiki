@@ -60,6 +60,21 @@ Simplified version on pointers, pointer is just a type of variable that is going
 
 * Automatically inserted by the compiler
 
+## Types of Ranges
+
+* Array or Slice
+* String
+* Map
+* Channel
+
+## If, Loop, Maps
+
+### Map Operations
+
+* Insert
+* Update
+* Delete
+* Check for existence
 
 
 
