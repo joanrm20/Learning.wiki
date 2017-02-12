@@ -46,6 +46,13 @@ Allow to handle concurrency by communicating through message and passing data in
 
 Simplified version on pointers, pointer is just a type of variable that is going to contain a memory address of another variable. 
 
+## User Defined Types!!!!
+
+## Go Functions
+
+* Multiple return values
+* Use it like any other type
+* Function literals
 
 
 
