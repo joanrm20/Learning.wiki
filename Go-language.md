@@ -53,6 +53,15 @@ Simplified version on pointers, pointer is just a type of variable that is going
 * Multiple return values
 * Use it like any other type
 * Function literals
+* Function can do multiple returns (`_` ignores)
+* Variadic functions too
+
+## Semicolons in Go
+
+* Automatically inserted by the compiler
+
+
+
 
 
 
