@@ -69,7 +69,7 @@ Simplified version on pointers, pointer is just a type of variable that is going
 
 ## If, Loop, Maps
 
-### Map Operations
+## Map Operations
 
 * Insert
 * Update
@@ -77,12 +77,13 @@ Simplified version on pointers, pointer is just a type of variable that is going
 * Check for existence
 
 
-### Properties of Arrays
+## Properties of Arrays
 * Fixed size
 * Array Type is size and underlying type
 * No initialization
 * Not a pointer
 
 
+## Interfaces in Go
 
-
+Named Type has to have required methods. Able to create methods that can take interface as parameters.
