@@ -77,6 +77,11 @@ Simplified version on pointers, pointer is just a type of variable that is going
 * Check for existence
 
 
+### Properties of Arrays
+* Fixed size
+* Array Type is size and underlying type
+* No initialization
+* Not a pointer
 
 
 
