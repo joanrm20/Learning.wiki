@@ -21,4 +21,9 @@
      }
    } 
   ```
-## Object Properties
+* ## Object Properties
+
+    * `Object.getOwnPropertyDescriptor(dog, 'name')`
+    * `writable`: defines whether property can be change `Object.getOwnPropertyDescriptor(dog, 'name', {writable, false})`. `Object.freeze(dog.name)`, avoid object attributes to be modify even if they are not writable.
+    * `enumerable`: 
+    *  
