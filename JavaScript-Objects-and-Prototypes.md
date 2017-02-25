@@ -12,3 +12,13 @@
 
     * `this` refers to an object, that object is whatever object is executing the current bit of code, by default that is the global object.
  
+* ES6
+  ```
+   class Dog {
+     constructor(name, color){
+       this.name = name;
+       this.color = color;
+     }
+   } 
+  ```
+## Object Properties
