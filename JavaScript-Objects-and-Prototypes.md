@@ -1,10 +1,15 @@
+## Creating JavaScript Objects
+
 ### Strict Mode
 
-Causes Js to throw errors in places where otherwise just silently fail, also disallow the use of deprecated parts of JS.
+* Causes Js to throw errors in places where otherwise just silently fail, also disallow the use of deprecated parts of JS.
 
 ### Object literal 
 
-`var dog = {name: 'Rocky', color: 'white' }`
+* `var dog = {name: 'Rocky', color: 'white' }`
 
 ### what's the `this` keyword
 
+* `this` refers to an object, that object is whatever object is executing the current bit of code, by default that is the global object.
+
+### 
