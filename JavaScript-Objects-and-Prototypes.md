@@ -21,6 +21,7 @@
      }
    } 
   ```
+
 ## Object Properties
 
 * `Object.getOwnPropertyDescriptor(dog, 'name')`
