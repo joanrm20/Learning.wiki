@@ -20,6 +20,7 @@ A type of data structure that stores elements of the same type (generally). It's
 You can think of an array, A , of size n as a contiguous block of cells sequentially indexed from 0 to n-1 which serve as containers for elements of the array's declared data type. To store an element, A , A[i] in some index  of array , use the syntax A[i] and treat it as you would any other variable (i.e., A[i] = value;).
 
 
+
 ## Input and OutPut with Streams and Files
 
 Streams is an ordered sequence of data.
@@ -40,3 +41,4 @@ Streams is an ordered sequence of data.
 
 
 
+From Sources as: Hacker Rank, PluralSight, StackOverflow , etc. 
