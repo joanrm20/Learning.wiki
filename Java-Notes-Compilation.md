@@ -41,4 +41,4 @@ Streams is an ordered sequence of data.
 
 
 
-From Sources as: Hacker Rank, PluralSight, StackOverflow , etc. 
+> From Sources as: Hacker Rank, PluralSight, StackOverflow , etc.
