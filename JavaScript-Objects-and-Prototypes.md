@@ -25,5 +25,10 @@
 
     * `Object.getOwnPropertyDescriptor(dog, 'name')`
     * `writable`: defines whether property can be change `Object.getOwnPropertyDescriptor(dog, 'name', {writable, false})`. `Object.freeze(dog.name)`, avoid object attributes to be modify even if they are not writable.
-    * `enumerable`: 
-    *  
+    * `enumerable`, `writable`, `configurable`
+
+* ## Prototypes
+    * A prototype Object that exist in every function in JS
+    * All the functions have a `prototype` object
+    * Objects doesn't have a `prototype` they have `__proto__` object
+    * 
