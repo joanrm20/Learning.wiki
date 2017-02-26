@@ -15,6 +15,10 @@ Most classes will have methods called getters and setters that get (return) or s
 ## Data Structures
 A way of organizing data that enables efficient storage, retrieval, and use.
 
+## Arrays
+A type of data structure that stores elements of the same type (generally). It's important to note that you'll often see arrays referred to as A in documentation, but the variable names you use when coding should be descriptive and begin with lowercase letters.
+You can think of an array, A , of size n as a contiguous block of cells sequentially indexed from 0 to n-1 which serve as containers for elements of the array's declared data type. To store an element, A , A[i] in some index  of array , use the syntax A[i] and treat it as you would any other variable (i.e., A[i] = value;).
+
 
 ## Input and OutPut with Streams and Files
 
