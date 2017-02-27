@@ -42,7 +42,6 @@
 * When we update the prototype attr from the prototype it affects the instanced objects
 
 * When we update an object attr, it doesn't update the rest neither updates the prototype, it adds a new attr.
-* 
 
-
+*  `Dog.prototype = Object.create(Animal.prototype)` inheritance
 
