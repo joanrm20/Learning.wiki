@@ -45,4 +45,4 @@
 
 *  `Dog.prototype = Object.create(Animal.prototype)` inheritance
 
-From Sources as: PluralSight, etc.
+> From Sources as: PluralSight, etc.
