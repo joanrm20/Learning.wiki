@@ -30,6 +30,19 @@
 
 ## Prototypes
 * A prototype Object that exist in every function in JS
+
 * All the functions have a `prototype` object
+
 * Objects doesn't have a `prototype` they have `__proto__` object
+
+* A `function's prototype`: is the object instance that will become the prototype for the all objects created using this function as a constructor.
+
+* `An object's prototype` : is the object instance from which the object is inherited.
+
+* When we update the prototype attr from the prototype it affects the instanced objects
+
+* When we update an object attr, it doesn't update the rest neither updates the prototype, it adds a new attr.
 * 
+
+
+
