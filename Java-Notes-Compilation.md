@@ -19,6 +19,8 @@ A way of organizing data that enables efficient storage, retrieval, and use.
 A type of data structure that stores elements of the same type (generally). It's important to note that you'll often see arrays referred to as A in documentation, but the variable names you use when coding should be descriptive and begin with lowercase letters.
 You can think of an array, A , of size n as a contiguous block of cells sequentially indexed from 0 to n-1 which serve as containers for elements of the array's declared data type. To store an element, A , A[i] in some index  of array , use the syntax A[i] and treat it as you would any other variable (i.e., A[i] = value;).
 
+## Maps
+Map is an interface that provides a blueprint for data structures that take  pairs and map keys to their associated values (it's important to note that both the  and the  must be Objects and not primitives). The implementation is done by implementing classes such as HashMap or LinkedHashMap. Consider the following code:
 
 
 ## Input and OutPut with Streams and Files
