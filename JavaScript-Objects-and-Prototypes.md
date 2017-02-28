@@ -10,7 +10,7 @@
 
 * ### what's the `this` keyword
 
-    * `this` refers to an object, that object is whatever object is executing the current bit of code, by default that is the global object.
+    * `this` refers to an object, that object is whatever object is executing the current bit of code, by default that's the global object.
  
 * ES6
   ```
