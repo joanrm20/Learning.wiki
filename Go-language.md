@@ -87,3 +87,10 @@ Simplified version on pointers, pointer is just a type of variable that is going
 ## Interfaces in Go
 
 Named Type has to have required methods. Able to create methods that can take interface as parameters.
+
+## Why Choose Go?
+
+* Focus on simplicity and clarity 
+* Full-featured HTTP processing and templating libraries
+* Easy deployed
+* 
