@@ -23,10 +23,13 @@ All mutations
 
 ## Writing a Counter Reducer with Tests
 
-*  A Reducer takes the state and action as arguments and returns next state.
-
+* A Reducer takes the state and action as arguments and returns next state.
 
 ## Store Methods: getState(), dispatch() and subscribe()
+* getState: Retrieves current state of Redux store.
+* dispatch: lets dispatch actions to change the state of your app.
+* subscribe: lets you register a callback that the redux will call anytime an action has been dispatch, so you can update the UI of your app.
+
 ## Implementing Store from Scratch
 ## React Counter Example
 ## Avoiding Array Mutations with concat(), slice() and ...spread
