@@ -31,6 +31,9 @@ All mutations
 * subscribe: lets you register a callback that the redux will call anytime an action has been dispatch, so you can update the UI of your app.
 
 ## Implementing Store from Scratch
+> asdas
+> asdasd 
+
 ## React Counter Example
 ## Avoiding Array Mutations with concat(), slice() and ...spread
 ## Avoiding Array Mutations with Object.assign() and ...spread
