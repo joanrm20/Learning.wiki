@@ -2,7 +2,7 @@
 
 ## Why is React cool?
 1. Reconciliation
-2. Diffing
+2. Diffing algorithm
 
 ## React
 1. Regular App example -> [link here]
