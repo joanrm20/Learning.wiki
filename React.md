@@ -15,3 +15,5 @@
 ## React Router
 ## GraphQL
 ## 
+
+Want to know more about JS, please check [>> go](https://github.com/joanrm20/Learning/wiki/JavaScript)
