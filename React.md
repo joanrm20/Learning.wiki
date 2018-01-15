@@ -13,6 +13,8 @@
 6. HOC
 7. 
 ## State Management
+1. Mobx
+2. Redux
 ## React Router
 ## GraphQL
 ## 
