@@ -1,16 +1,17 @@
 ## What's React?
 
+## Why is React cool?
+1. Reconciliation
+2. Diffing
 
 ## React
 1. Regular App example -> [link here]
 2. Containers and Components
 3. Local React state
 4. Prop Types
-5. Reconciliation
-6. Diffing
-7. React16 (Fragments, Portals and Error Boundaries)
-8. HOC
-9. 
+5. React16 (Fragments, Portals and Error Boundaries)
+6. HOC
+7. 
 ## State Management
 ## React Router
 ## GraphQL
