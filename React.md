@@ -15,6 +15,7 @@
 ## State Management
 1. Mobx
 2. Redux
+   [go >>](https://github.com/joanrm20/Learning/wiki/Redux-Notes)
 ## React Router
 ## GraphQL
 [go >>](https://github.com/joanrm20/Learning/wiki/GraphQL)
