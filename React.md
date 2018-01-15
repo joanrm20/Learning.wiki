@@ -1,13 +1,17 @@
 ## What's React?
+
+
 ## React
-1. 
+1. Regular App example -> [link here]
 2. Containers and Components
-3. Prop Types
-4. Reconciliation
-5. Diffing
-6. React16 (Fragments, Portals and Error Boundaries)
-7. HOC
-8. 
+3. Local React state
+4. Prop Types
+5. Reconciliation
+6. Diffing
+7. React16 (Fragments, Portals and Error Boundaries)
+8. HOC
+9. 
 ## State Management
+## React Router
 ## GraphQL
 ## 
