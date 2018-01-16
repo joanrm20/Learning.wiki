@@ -12,12 +12,10 @@
    1. **Separation of concerns Containers vs Components**
    2. **StateFul vs Stateless**
    3. **Keys**
-   4. 
 3. Local React state
 4. Prop Types
 5. React16 (Fragments, Portals and Error Boundaries)
 6. HOC
-7. 
 ## State Management
 1. Mobx
    What it's?
