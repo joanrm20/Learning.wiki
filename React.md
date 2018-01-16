@@ -5,7 +5,7 @@
 2. Diffing algorithm
 
 ## React
-1. Regular App example -> [got and fork](https://codesandbox.io/s/2w2r40op3y)
+1. Regular App example -> [go and fork](https://codesandbox.io/s/2w2r40op3y)
 2. Containers and Components
 3. Local React state
 4. Prop Types
