@@ -1,7 +1,9 @@
 ## What's React?
 * JavaScript library for building User Interfaces
 * React is about writing apps split into components, Why is this important?
-* 
+## React-Dom?
+## Jsx?
+
 
 
 ## Why is React cool?
