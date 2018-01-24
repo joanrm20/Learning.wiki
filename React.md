@@ -1,4 +1,8 @@
 ## What's React?
+* JavaScript library for building User Interfaces
+* React is about writing apps split into components, Why is this important?
+* 
+
 
 ## Why is React cool?
 1. Reconciliation
