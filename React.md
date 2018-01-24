@@ -1,8 +1,12 @@
 ## What's React?
 * JavaScript library for building User Interfaces
 * React is about writing apps split into components, Why is this important?
-## React-Dom?
+## ReactDOM?
+   It contains a `render` method that allows us to render a JS function as a Component to the real DOM.
+   `ReactDOM.render(<App />, document.querySelector('#root'));`
+
 ## Jsx?
+   Syntactical sugar, behind scenes it gets compiled to JS. Babel takes care of the parsing
 
 
 
