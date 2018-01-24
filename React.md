@@ -1,6 +1,12 @@
 ## What's React?
 * JavaScript library for building User Interfaces
 * React is about writing apps split into components, Why is this important?
+
+## Why React?
+* UI state becomes difficult to handle with Vanilla JS.
+* Focus on business logic, not on preventing your App from exploding.
+* Huge ecosystem, Active Community and high performance.
+
 ## ReactDOM?
    It contains a `render` method that allows us to render a JS function as a Component to the real DOM.
    `ReactDOM.render(<App />, document.querySelector('#root'));`
