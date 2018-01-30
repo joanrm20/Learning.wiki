@@ -18,6 +18,9 @@
 
 ## Why is React cool?
 1. Reconciliation
+    Process in which React kind of appears to reload data or the whole app on updates, when really it doesn’t. 
+    It’s the API that handles what changes on every update.
+    ![](https://cdn-images-1.medium.com/max/1600/0*fFLhD2DrRCW3S2NB.)
 2. Diffing algorithm
 3. One way vs Two way
 
