@@ -29,6 +29,10 @@
 2. Containers and Components
     
    1. **Separation of concerns Containers vs Components**
+    * Functional components (also referred to as "presentational", "dumb" or "stateless" components)
+         `const cmp = () => { return <div>some JSX</div> } `
+    * Class-based components (also referred to as "containers", "smart" or "stateful" components) 
+         `class Cmp extends React.Component { render () { return <div>some JSX</div> } } `
    2. **StateFul vs Stateless**
    3. **Keys**
 3. Local React state
