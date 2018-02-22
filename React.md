@@ -23,6 +23,7 @@
 
 2. Diffing algorithm
 3. One way vs Two way
+      ![databinding](https://i.stack.imgur.com/iz4Hs.png)
 
 ## React
 1. Regular App example -> [go and fork](https://codesandbox.io/s/2w2r40op3y)
