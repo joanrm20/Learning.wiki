@@ -13,7 +13,14 @@
 
 1. Ik: I
 2. Jij/je (informeel) - U (formeel): You
-3. Hij
+3. Hij: He
+4. Zij/ze: She
+5. Het: it
+
+## Pluralis
+1. Wij/we: We
+2. Jullie: You
+3. Zij/ze: They 
 
 
 
