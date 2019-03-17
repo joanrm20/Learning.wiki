@@ -36,6 +36,19 @@
 3. Hun: Their
 
 
+# Vraagwoorden
+* Wie?: Who?
+* Hoe?: How?
+* Wat?: What?
+* Waar?: Where?
+* Welke? Which?
+* Wanneer?: When?
+* Waarom?: Why?
+* Hoeveel?: How many?
+
+**Vragen met vraagwoorden:**
+Waarom      - leer     -  je       -  Nederlands?
+Vraagwoord  - Verb 1+  -  subject  -  rest
 
 
 # Woordenlijst
