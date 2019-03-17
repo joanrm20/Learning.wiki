@@ -44,3 +44,4 @@
 * Makkelijk: **easy**
 * Dichtbij: **nearby**
 * Samen: **together**
+* Bezoek: **visitors**
