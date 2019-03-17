@@ -1,4 +1,4 @@
-# Persoonlijke Informatie 2
+# Persoonlijke Informatie
 
 ### Vraag + antwoord
 * Wie ben jij? -> Hallo! Ik ben Jose
@@ -22,7 +22,18 @@
 2. Jullie: You
 3. Zij/ze: They 
 
+# Possessief Pronomen
 
+## Singularis
+1. Mijn: My
+2. Jouw, je(informeel) - Uw(formeel) : Your
+3. Zijn: His
+4. Haar: Her
+
+## Pluralis
+1. Ons(with het), Onze(with de): Our
+2. Jullie: Your
+3. Hun: Their
 
 
 
