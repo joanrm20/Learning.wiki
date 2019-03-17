@@ -47,8 +47,8 @@
 * Hoeveel?: How many?
 
 **Vragen met vraagwoorden:**
-Waarom      - leer     -  je       -  Nederlands?
-Vraagwoord  - Verb 1+  -  subject  -  rest
+* Waarom      - leer     -  je       -  Nederlands?
+* Vraagwoord  - Verb 1+  -  subject  -  rest
 
 
 # Woordenlijst
