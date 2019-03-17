@@ -8,6 +8,12 @@
 * Wat is je telefoonnummer? -> Mijn telefoonnummer is 03449449.
 * Hoe oud ben je? -> Ik ben 28 jaar.
 
+# Pronomen: subject
+## Singularis
+
+1. Ik: I
+2. Jij/je (informeel) - U (formeel): You
+3. Hij
 
 
 
