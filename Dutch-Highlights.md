@@ -119,6 +119,29 @@
 ## Om
 * Specifiek tijd: Ik heb les om 9 uur
 
+***
+
+# Bestellen - Afrekenen - Bedanken
+
+## Bestellen(to order)
+* Mag ik:
+* Ik wil graag:
+* ..., alstublieft:
+* Voor mij: 
+
+## Afrekenen(to pay)
+* Mag ik de rekening, alstublieft?
+* Ik wil graag afrekenen / betalen.
+* Mag / Kan ik afrekenen / betalen?
+
+## Bedanken (to thank)
+* Dank je (wel) - Dank U (wel)
+* Bedankt
+
+***
+
+# Het artikel
+
 
 # Woordenlijst
 * Vandaan: **from**, i.e: Ik kom uit Costa Rica. En jij? Waar kom jij **vandaan**?
