@@ -106,6 +106,20 @@
 
 ***
 
+# TIJD + preposities
+## Op
+* Specifiek dag: Ik heb les op maandag
+* Specifiek datum: Ik heb les op 15 augustus
+
+## In
+* Maand: Ik ben jarig in februari
+* Seizoen: Kerst is in de winter
+* Specifiek jaar: We leven in 2018
+
+## Om
+* Specifiek tijd: Ik heb les om 9 uur
+
+
 # Woordenlijst
 * Vandaan: **from**, i.e: Ik kom uit Costa Rica. En jij? Waar kom jij **vandaan**?
 * Moeilijk: **difficult**
