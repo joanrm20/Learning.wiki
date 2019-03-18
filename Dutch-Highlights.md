@@ -37,9 +37,9 @@
 
 # UiterLijk Beschrijven
 
-* Hij/Zij is.....
-* Hij/Zij heeft....
-* 
+* Hij/Zij is: Hij is lang - Zij is jong.
+* Hij/Zij heeft: Hij heeft een bril - Zij heeft bruine ogen
+
 
 
 # Vraagwoorden
