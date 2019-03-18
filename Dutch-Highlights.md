@@ -35,6 +35,12 @@
 2. Jullie: Your
 3. Hun: Their
 
+# UiterLijk Beschrijven
+
+* Hij/Zij is.....
+* Hij/Zij heeft....
+* 
+
 
 # Vraagwoorden
 * Wie?: Who?
@@ -59,3 +65,5 @@
 * Samen: **together**
 * Bezoek: **visitors**
 * Lijk: **look like**
+* Uiterlijk: **appereance**
+* Bril: **Glasses**
