@@ -58,3 +58,4 @@
 * Dichtbij: **nearby**
 * Samen: **together**
 * Bezoek: **visitors**
+* Lijk: **look like**
