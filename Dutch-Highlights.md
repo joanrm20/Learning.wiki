@@ -67,6 +67,7 @@
 
 # De Tijd
 
+
 ***
 
 # Dangen van de week
@@ -82,6 +83,27 @@
 * Overmorgen: Day after tomorrow
 * Gisteren: Yesterday
 * Eergisteren: Day before tomorrow
+
+***
+
+# Maanden en seizoenen
+* Januari: January
+* Februari: February
+* Maart: March
+* April: April
+* Mei: May
+* Juni: June
+* Juli: July
+* Augustus: August
+* September: September
+* Oktober: October
+* November: November
+* December: December
+
+* De lente/het voorjaar: Spring
+* De Zomer: Summer
+* De herfst: Autum
+* De winter: Winter
 
 ***
 
