@@ -8,6 +8,9 @@
 * Wat is je telefoonnummer? -> Mijn telefoonnummer is 03449449.
 * Hoe oud ben je? -> Ik ben 28 jaar.
 
+***
+
+
 # Pronomen: subject
 ## Singularis
 
@@ -22,6 +25,8 @@
 2. Jullie: You
 3. Zij/ze: They 
 
+***
+
 # Possessief Pronomen
 
 ## Singularis
@@ -35,12 +40,14 @@
 2. Jullie: Your
 3. Hun: Their
 
+***
+
 # UiterLijk Beschrijven
 
 * Hij/Zij is: Hij is lang - Zij is jong.
 * Hij/Zij heeft: Hij heeft een bril - Zij heeft bruine ogen
 
-
+***
 
 # Vraagwoorden
 * Wie?: Who?
@@ -56,7 +63,11 @@
 * Waarom      - leer     -  je       -  Nederlands?
 * Vraagwoord  - Verb 1+  -  subject  -  rest
 
+***
+
 # De Tijd
+
+***
 
 # Dangen van de week
 * Maandag: Monday
@@ -72,7 +83,7 @@
 * Gisteren: Yesterday
 * Eergisteren: Day before tomorrow
 
-
+***
 
 # Woordenlijst
 * Vandaan: **from**, i.e: Ik kom uit Costa Rica. En jij? Waar kom jij **vandaan**?
