@@ -56,6 +56,23 @@
 * Waarom      - leer     -  je       -  Nederlands?
 * Vraagwoord  - Verb 1+  -  subject  -  rest
 
+# De Tijd
+
+# Dangen van de week
+* Maandag: Monday
+* Dinsdag: Tuesday
+* Woensdag: Wednesday
+* Donderdag: Thursday
+* Vridag: Friday
+* Zaterdag: Saturday
+* Zondag: Sunday
+* Vandaag: Today
+* Morgen: Tomorrow
+* Overmorgen: Day after tomorrow
+* Gisteren: Yesterday
+* Eergisteren: Day before tomorrow
+
+
 
 # Woordenlijst
 * Vandaan: **from**, i.e: Ik kom uit Costa Rica. En jij? Waar kom jij **vandaan**?
