@@ -99,7 +99,6 @@
 * Oktober: October
 * November: November
 * December: December
-
 * De lente/het voorjaar: Spring
 * De Zomer: Summer
 * De herfst: Autum
