@@ -141,6 +141,13 @@
 ***
 
 # Het artikel
+## Definiet:
+## Indefiniet:
+
+***
+
+# Zullen / een afspraak maken
+
 
 
 # Woordenlijst
